@@ -1,0 +1,136 @@
+/* Card styles */
+.card {
+  position: relative;
+  background: linear-gradient(135deg, #fff9fb 30%, #f4f4fc 100%);
+  border-radius: 30px;
+  box-shadow: 0 6px 32px 0 #b6a4f419;
+  padding: 20px 24px;
+  min-width: 220px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  border-left: 8px solid #8f8bf6;
+  overflow: hidden;
+  transition: box-shadow 0.18s, border-color 0.18s, transform 0.18s;
+}
+
+.card:hover {
+  box-shadow: 0 12px 44px #bfbafc40;
+  border-left: 8px solid #efa3f7;
+  transform: translateY(-4px) scale(1.03);
+  background: linear-gradient(120deg, #f7f2fa 50%, #e1d6fb 100%);
+}
+
+.card h4 {
+  font-size: 14px;
+  color: #7e6af8;
+  font-weight: 900;
+  margin-bottom: 16px;
+  margin-top: 0;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.card p {
+  font-size: 24px;
+  color: #332c82;
+  margin: 0;
+  font-weight: 900;
+  letter-spacing: 0.5px;
+  line-height: 1.1;
+}
+
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  padding: 10px 32px;
+  border-bottom: 1px solid #ddd;
+  h2 {
+    color: #7e6af8;
+;
+  }
+}
+
+.nav-links a {
+  margin-left: 16px;
+  text-decoration: none;
+  color: #7e6af8;
+  font-weight: 600;
+}
+
+.nav-links a:hover {
+  color: #556cd6;
+}
+
+/* Search Bar */
+.search-bar {
+  width: 100%;
+  padding: 12px 20px;
+  font-size: 15px;
+  border: 1.7px solid #e9e5fa;
+  border-radius: 10px;
+  margin-bottom: 22px;
+  background: #f9f8fd;
+  box-sizing: border-box;
+  font-weight: 500;
+  transition: border 0.2s;
+}
+
+.search-bar:focus {
+  border: 2px solid #835ffc;
+  outline: none;
+  background: #fff;
+}
+
+/* Loader and Error */
+.loader {
+  text-align: center;
+  padding: 42px 0 38px 0;
+  font-size: 22px;
+  color: #7367f0;
+  font-weight: 700;
+}
+
+.error {
+  text-align: center;
+  padding: 42px 0 38px 0;
+  font-size: 20px;
+  color: #f06292;
+  font-weight: 700;
+}
+
+/* Chart container */
+.chart-container {
+  background: linear-gradient(120deg, #f3f3fd 40%, #f5efff 100%);
+  box-shadow: 0 8px 32px 0 #7a78fb11;
+  border-radius: 20px;
+  border: 1px solid #DDD;
+  padding: 16px;
+  min-width: 450px;
+  min-height: 350px;
+  width: 80%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.chart-container {
+  canvas {
+    width: 760px !important;
+    height: 380px !important;
+  }
+}
+
+body {
+  /* Linear gradient for full screen */
+  background: linear-gradient(120deg, #ece9fc 0%, #f6f7fb 100%);
+  min-height: 100vh;
+  margin: 0;
+  font-family: 'Inter', 'Roboto', Arial, sans-serif;
+  color: #32325d;
+}
+

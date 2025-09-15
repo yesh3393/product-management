@@ -1,0 +1,57 @@
+/* Dashboard page */
+.dashboard {
+  max-width: 1400px;
+  min-height: 80vh;
+  margin: 32px auto 0 auto;
+  padding: 0 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.dashboard h2 {
+  margin-bottom: 24px;
+  font-weight: 700;
+  font-size: 32px;
+  color: #32325d;
+  padding-left: 10px;
+}
+
+.dashboard-main {
+  display: flex;
+  align-items: stretch;
+  gap: 32px;
+  margin-top: 0;
+  width: 100%;
+  min-height: 540px;
+  flex-wrap: wrap;
+}
+
+.kpi-cards-vertical {
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+  margin: 0 auto;
+}
+
+.dashboard-chart-wrap {
+  flex: 1 1 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  min-height: 400px;
+}
+
+/* Products page */
+.products-page {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px 40px 0;
+  box-sizing: border-box;
+}
+
+.search-row {
+  margin-bottom: 18px;
+  max-width: 600px;
+}
